@@ -1,0 +1,77 @@
+
+# ========================================
+# .NET Build Results
+# ========================================
+
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ========================================
+# IDE and Editor
+# ========================================
+
+.vs/
+.vscode/
+.idea/
+*.rsuser
+
+# ========================================
+# NuGet
+# ========================================
+
+*.nupkg
+*.snupkg
+**/packages/
+
+# ========================================
+# Environment Variables and Secrets
+# ========================================
+
+.env
+.env.*
+!.env.example
+
+appsettings.Local.json
+appsettings.*.Local.json
+
+# ========================================
+# Media Storage
+# ========================================
+
+/data/
+/storage/
+/uploads/
+/thumbnails/
+/metadata/
+/outputs/
+
+# ========================================
+# Infrastructure Data
+# ========================================
+
+/postgres-data/
+/rabbitmq-data/
+
+# ========================================
+# Temporary Files and Logs
+# ========================================
+
+*.log
+*.tmp
+*.temp
+
+# ========================================
+# Operating System Files
+# ========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
