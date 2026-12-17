@@ -7,4 +7,7 @@
     <Project Path="src/Media.Web/Media.Web.csproj" />
     <Project Path="src/Media.Worker/Media.Worker.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Media.Shared.SmokeTests/Media.Shared.SmokeTests.csproj" />
+  </Folder>
 </Solution>

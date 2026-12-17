@@ -34,4 +34,9 @@ public class Video
     /// Gets or sets the creation time in UTC.
     /// </summary>
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+
+    /// <summary>
+    /// Gets or sets the processing jobs associated with this video.
+    /// </summary>
+    public ICollection<Job> Jobs { get; set; } = new List<Job>();
 }
