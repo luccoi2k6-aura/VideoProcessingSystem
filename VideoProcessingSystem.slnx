@@ -8,6 +8,7 @@
     <Project Path="src/Media.Worker/Media.Worker.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Media.Data.IntegrationTests/Media.Data.IntegrationTests.csproj" />
     <Project Path="tests/Media.Shared.SmokeTests/Media.Shared.SmokeTests.csproj" />
   </Folder>
 </Solution>
