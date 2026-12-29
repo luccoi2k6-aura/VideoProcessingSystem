@@ -75,3 +75,6 @@ appsettings.*.Local.json
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Local media storage
+/data/
