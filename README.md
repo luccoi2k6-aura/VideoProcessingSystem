@@ -1,4 +1,7 @@
 # VideoProcessingSystem
+Mã Đề: 14
+Họ Và Tên: Nguyễn Văn Lực
+Mã Sinh Viên: Dtc245200013
 
 ## 1. Giới thiệu
 
